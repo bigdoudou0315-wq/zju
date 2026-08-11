@@ -1,0 +1,4 @@
+interface:
+  display_name: "ZJU Policy Quiz"
+  short_description: "Answer ZJU policy quiz questions."
+  default_prompt: "Use $zju-policy-quiz to answer ZJU policy quiz questions with exact source clauses."
